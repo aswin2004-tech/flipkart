@@ -1,0 +1,494 @@
+html,body{
+    min-height: 100%;
+    overflow: auto;
+}
+.main{
+    width: 100%;
+    height: 1000px;;
+    background-color:rgb(235, 235, 235);
+    
+}
+.nav{
+    width: 100%;
+    height: 60px;
+    background-color: rgb(255, 255, 255);
+ position: sticky;
+ top: 0;
+   
+}
+
+.f1{
+    display: flex;
+    margin-top: -22px;
+    margin-left: 10px;
+    position: relative;
+    left: 50px;
+   
+
+
+}
+.font{
+   margin-right: 21px;
+   font-size: 14px;
+   font-weight: 400;
+   color: rgb(51, 51, 51);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  cursor: pointer;
+
+}
+.f2{
+    display: flex;
+    position: relative;
+    left: 616px;
+    margin-top: -17px;    
+}
+.font2{
+    margin-right: 19px;
+    font-size: 12px;
+    font-weight: 400;
+    color: rgb(51, 51, 51);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    cursor: pointer;
+
+
+}
+body{
+    overflow: hidden;
+}
+.logo{
+    width: 135px;
+    height: 100px;
+    align-items: center;
+    position: relative;
+    bottom: 55px;
+    left: 53px;
+}
+.ko{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 16px;
+   font-weight: 430;
+   color: rgb(58, 58, 58);
+   display: flex;
+   margin-left: 1068px;
+   position: relative;
+   bottom: 185px;
+   right: 147px;
+   line-height: 19px;
+   cursor: pointer;
+
+
+}
+.search{
+    max-width: 534px;
+    height: 32px;
+    background-color: rgb(234, 247, 253);
+    display: flex;
+    margin-left: 194px;
+    position: relative;
+    bottom: -12px;
+    border: 1px solid rgb(233, 237, 238);
+    border-radius: 10px;
+    cursor: pointer;
+
+}
+.sear{
+    width: 89%;
+    height: 35px;
+    background: transparent;
+    outline: none;
+    border: none;
+    margin-left: 20px;
+    cursor: pointer;
+
+}
+.material-symbols-outlined{
+    color:gray;
+    position: relative;
+    left: 10px;
+    top: 5px;
+}
+.btn{
+    color: rgb(68, 68, 68);
+    background-color: transparent;
+    display: block;
+    position: relative;
+    cursor: pointer;
+    left: 773px;
+    bottom: 245px;
+    font-weight: 430;
+    font-size: 16px;
+    height: 25px;
+    width: 67px;
+    text-align: center;
+    border: none; 
+
+
+}
+.bseller{
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 16px;
+   font-weight: 430;
+   display: flex;
+   margin-left: 1068px;
+   position: relative;
+ bottom:80px ;
+ right: 20px;
+   line-height: 19px;
+   color: rgb(66, 66, 66);
+   cursor: pointer;
+cursor: pointer;
+}
+
+.menu{
+    position: relative;
+    left: 1240px;
+    bottom: 112px;
+    cursor: pointer;
+
+}
+.nav2{
+    width: 100%;
+    height: 150px;
+    background-color: rgb(227, 234, 235);
+    display: flex;
+    align-items: center;
+    justify-self: center;
+    justify-content: space-evenly;
+    position: relative;
+    bottom: 92px;
+}
+.nav2elements{
+    width: 99%;
+    height: 90%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-evenly;
+}
+.sb1{
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+   
+}
+.sb2{
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+ 
+    
+}
+.sb3{
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+
+}
+.sb4{
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+    
+}
+.sb5{
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+    
+}
+.sb6{
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+   
+}
+.sb7{
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+    
+}
+.sb8{
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+
+}
+.content1{
+    width: 100%;
+    height: 280px;
+    background-color: rgb(227, 234, 235);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-evenly;
+    position: relative;
+    bottom: 93px;
+}
+.content1elements{
+    width: 99%;
+    height: 90%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.bb1{
+    width: 130px;
+    height: 190px;
+    text-align: center;
+    cursor: pointer;
+    
+}
+.bb2{
+    width: 130px;
+    height: 190px;
+    text-align: center;
+    cursor: pointer;
+    
+}
+.bb3{
+    width: 130px;
+    height: 190px;
+    text-align: center;
+    cursor: pointer;
+}
+.bb4{
+    width: 130px;
+    height: 190px;
+    text-align: center;
+    cursor: pointer;
+   
+}
+.bb5{
+    width: 130px;
+    height: 190px;
+  text-align: center;
+  cursor: pointer;
+    
+}
+.bbb6{
+    width: 175px;
+    height: 235px;
+    cursor: pointer;
+
+   
+}
+.big{
+    width: 175px;
+    height: 235px;
+}
+.content2{
+    width: 100%;
+    height: 260px;
+    background-color:rgb(227, 234, 235);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-evenly;
+    position: relative;
+    bottom: 106px;
+}
+.content2elements{
+    width: 99%;
+    height: 90%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-evenly;
+}
+.hb1{
+    width: 370px;
+    height: 200px;
+    cursor: pointer;
+    
+}
+.hb2{
+    width: 370px;
+    height: 200px;
+    cursor: pointer;
+    
+}
+.hb3{
+    width: 370px;
+    height: 200px;
+    cursor: pointer;
+
+}
+.image1{
+    width: 370px;
+    height: 200px;
+        &:hover{
+        transition: 0.3s;
+        transform: scale(1.1);
+    }
+
+}
+.image2{
+    width: 370px;
+    height: 200px;
+    &:hover{
+        transition: 0.3s;
+        transform: scale(1.1);
+    }
+}
+.image3{
+    width: 370px;
+    height: 200px;
+    &:hover{
+        transition: 0.3s;
+        transform: scale(1.1);
+    }
+}
+.minu{
+    font-family: Arial, Helvetica, sans-serif;
+    position: relative;
+    bottom: 22px;
+    text-align: center;
+    font-size: 12px;
+}
+.clogo{
+    width: 60px;
+    height: 60px;
+    position: absolute;
+    right: 393px;
+    bottom: -11px;
+}
+.sellerlogo{
+    width: 60px;
+    height: 60px;
+    position: absolute;
+    right: 284px;
+    bottom: 602px;
+}
+.loginlogo{
+    width: 60px;
+    height: 60px;
+    position: absolute;
+    right: 528px;
+    bottom: -11px;
+}
+
+.content3{
+
+    width: 100%;
+    height: 275px;
+    background-color:rgb(227, 234, 235);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-evenly;
+    position: relative;
+    bottom: 106px;
+}
+
+
+.content3elements{
+    width: 99%;
+    height: 90%;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-evenly;
+}
+
+
+.li1{
+    width: 370px;
+    height: 200px;
+    text-align: center;
+    cursor: pointer;
+        &:hover{
+     
+        box-shadow: 10px 10px 15px rgb(63, 14, 63);
+         
+        transition: 0.5s;
+    }
+    
+}
+
+
+.li2{
+    width: 370px;
+    height: 200px;
+    cursor: pointer;
+    text-align: center;
+        &:hover{
+     
+        box-shadow: 10px 10px 15px rgb(63, 14, 63);
+         
+        transition: 0.5s;
+    }
+    
+}
+
+
+.li3{
+    width: 370px;
+    height: 200px;
+    cursor: pointer;
+    text-align: center;
+        &:hover{
+     
+        box-shadow: 10px 10px 15px rgb(63, 14, 63);
+         
+        transition: 0.5s;
+    }
+    
+}
+
+
+.li4{
+    width: 370px;
+    height: 200px;
+    cursor: pointer;
+    text-align: center;
+        &:hover{
+     
+        box-shadow: 10px 10px 15px rgb(63, 14, 63);
+         
+        transition: 0.5s;
+    }
+    
+}
+
+
+.li5{
+    width: 370px;
+    height: 200px;
+    cursor: pointer;
+    text-align: center;
+        &:hover{
+     
+        box-shadow: 10px 10px 15px rgb(63, 14, 63);
+         
+        transition: 0.5s;
+    }
+    
+}
+.appliances{
+    width: 180px;
+    height: 150px;
+}
+
+.last{
+    font-family: Arial, Helvetica, sans-serif;
+}
+p{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.best{
+    position: relative;
+    bottom: 20px;
+}
+
+@media (min-width:500px) and (max-width:700px){
+  
+
+  
+}
